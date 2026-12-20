@@ -59,12 +59,12 @@ window.TESIS = {
       notas: 'Es una meta, no un resultado. Las bases salen de la encuesta propia. Las equivalencias son cuentas propias para dar magnitud: 228 t ÷ 28 t por camión ≈ 8; 228.000 kg ÷ 365 ≈ 625 kg por día; 228.000 kg ÷ 50 g ≈ 4,5 millones de mates.' },
 
     { tipo: 'solucion', cap: 'La solución', quien: 'Guni', fondo: 'papel',
-      eye: '', titulo: 'Que la conozcan <em>como la yerba para compartir.</em>',
-      lead: 'El nombre ya habla de vínculo. El problema es que casi nadie la conoce.',
+      eye: '', titulo: 'Para que la compren, <em>primero la tienen que conocer.</em>',
+      lead: 'Por eso el problema de ventas se resuelve con comunicación.',
       pasos: [
-        ['Que la vean', 'Hoy 7 de cada 10 no saben que existe.', 'img/sillon-padre-hijo.jpg'],
-        ['Que la prueben', 'Hoy solo el 3% la toma.', 'img/c-pack.jpg'],
-        ['Que la elijan', 'Que esté presente cuando van a comprar yerba.', 'img/kiosco.jpg']],
+        ['La conocen', 'Hoy 7 de cada 10 no saben que existe.', 'img/sillon-padre-hijo.jpg'],
+        ['La prueban', 'Hoy solo el 3% la toma.', 'img/c-pack.jpg'],
+        ['La eligen', 'Así llega el +4% de consumo.', 'img/kiosco.jpg']],
       notas: 'Puente entre el problema y el objetivo de comunicación: el 69% no la conoce (que la vean), solo el 3% la consume (que la prueben) y por eso la meta es llegar al 60% del target. Posicionamiento y no reconocimiento: no es “acá estoy”, es “soy esto”. Notoriedad y significado se construyen juntos.' },
 
     { tipo: 'objetivo', cap: 'La solución', quien: 'Guni', fondo: 'verde',

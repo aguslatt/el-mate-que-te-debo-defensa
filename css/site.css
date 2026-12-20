@@ -1411,4 +1411,6 @@ body[data-tipo=pieza] .pie-nav{bottom:calc(var(--u)*5.4)}
 .tm-2{display:grid;grid-template-columns:1.15fr 1fr;gap:calc(var(--u)*2.2);align-items:start;border-top:1px solid rgba(58,32,24,.18);padding-top:calc(var(--u)*1.9)}
 .tm-2 strong{display:block;font:800 calc(var(--u)*1.75)/1.15 var(--t);color:var(--rojo)}
 @media (max-width:899px){.tm-w{gap:18px;padding-top:6px}.tm-w .tkl{font-size:10px}.tm-w .regla2 .on b{font-size:26px}.tm-w .regla2 em{font-size:10px}.tm-w .nsev span{font-size:13px}.tm-2{grid-template-columns:1fr;gap:18px;padding-top:16px}.tm-2 strong{font-size:18px}}
+/* como se resuelve: cadena con flechas */
+@media (min-width:900px){.t-solucion .tres{gap:calc(var(--u)*5)} .t-solucion .tres li+li::before{content:"→";position:absolute;left:calc(var(--u)*-4.1);top:50%;transform:translateY(-50%);font:900 calc(var(--u)*3.2)/1 var(--n);color:var(--rojo)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
