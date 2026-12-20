@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romance · Trabajo Integrador Final</title>
+<meta name="claude:search" content="Presentación interactiva del Trabajo Integrador Final de Publicidad (UADE): campaña integral para Yerba Mate Romance. Problema, objetivos, target, insight, concepto, piezas, medios, flowchart, presupuesto y recupero.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/sofa.jpg">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-fondo="set">
+<header class="top">
+  <a class="marca" href="#e1" aria-label="Ir al inicio"><img src="img/logo-verde.png" alt="Yerba Mate Romance"></a>
+  <span id="cap" aria-live="polite"></span>
+  <nav aria-label="Herramientas de presentación">
+    <button type="button" data-abre="indice" title="Índice (I)">Índice</button>
+    <button type="button" hidden style="display:none" data-abre="fuentes" title="Metodología y fuentes (F)">Fuentes</button>
+    <button type="button" hidden style="display:none" id="b-mov" aria-pressed="false" title="Pausar o reanudar el movimiento (M)">Pausar</button>
+    <button type="button" hidden style="display:none" id="b-notas" aria-pressed="false" title="Notas del expositor (N)">Notas</button>
+    <button type="button" id="b-full" aria-pressed="false" title="Pantalla completa (P)">Pantalla completa</button>
+  </nav>
+</header>
+
+<main id="deck"><noscript><p>Esta presentación necesita JavaScript para mostrarse.</p></noscript></main>
+
+<aside id="notas" aria-label="Notas del expositor"><p id="notas-txt"></p></aside>
+<div class="pie-nav">
+  <span id="cont"></span>
+  <button type="button" id="ant" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" id="sig" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<div id="barra" aria-hidden="true"><i></i></div>
+
+<dialog id="indice" aria-labelledby="ti"><div class="hoja">
+  <button class="x" type="button" data-cierra>Cerrar</button>
+  <h2 id="ti">Índice</h2>
+  <ol id="indice-lista"></ol>
+  <p class="atajos"><kbd>→</kbd><kbd>↓</kbd><kbd>Espacio</kbd> avanzar · <kbd>←</kbd><kbd>↑</kbd> volver · <kbd>I</kbd> índice · <kbd>F</kbd> fuentes · <kbd>N</kbd> notas · <kbd>P</kbd> pantalla completa · <kbd>M</kbd> pausar movimiento · <kbd>Esc</kbd> cerrar</p>
+</div></dialog>
+
+<dialog id="fuentes" aria-labelledby="tf"><div class="hoja">
+  <button class="x" type="button" data-cierra>Cerrar</button>
+  <h2 id="tf">Metodología y fuentes</h2>
+  <h3>Investigación propia</h3>
+  <ul class="l">
+    <li><strong>Encuesta digital</strong>, del 25 de agosto al 6 de septiembre de 2026: 403 respuestas válidas. Muestra no probabilística, por conveniencia, difundida en redes. No es extrapolable a la población: explora un público joven y urbano (44,4% tiene 16 a 24 años; 79,9% vive en CABA o AMBA).</li>
+    <li>Módulo de hábitos: quienes toman mate cada semana (n = 315). Módulo de barreras: consumo esporádico (n = 88). Comparación antes y después de la pandemia: quienes tomaban en los dos períodos (n = 221).</li>
+    <li><strong>Entrevista en profundidad</strong> a Rosario Estrada, psicóloga clínica de orientación psicoanalítica, 9 de septiembre de 2026, 30 minutos, por videollamada.</li>
+  </ul>
+  <h3>Dos indicadores que no se suman</h3>
+  <p>El 59,7% mide una conducta (toma mate más veces solo que acompañado; n = 315). El 81,6% mide una opinión (acuerdo con “compartir mate genera cercanía y confianza”, escala de 1 a 5, M = 4,25; n = 403) y se mantiene en 77,1% entre quienes toman mayormente solos.</p>
+  <h3>Qué es meta y qué es dato</h3>
+  <p>Son hallazgos de la encuesta: 69,0%, 15,6%, 3,0%, 59,7%, 81,6%, 40,9% y 31,8%. Son metas o proyecciones de planificación: +4% de consumo, 60% del target, 40% de asociación, 12.000 pruebas, 63,2% de alcance estimado y el recupero en 20 meses. La campaña no salió al aire.</p>
+  <h3>Medición prevista</h3>
+  <p>Encuesta pre (marzo) y post (julio) de 400 casos, ±4,9 puntos al 95%. Reportes semanales de plataformas; cine y Kiosco por informe del proveedor; ventas con datos mensuales de Gerula durante 12 meses.</p>
+  <h3>Respaldo para preguntas</h3>
+  <details>
+      <summary>¿Por qué sin TV, radio ni gráfica?</summary>
+      <p>No es que no sirvan. Es que con este target rinden menos.</p>
+      <div class="tabla"><table class="dat">
+        <thead><tr><th>Medio</th><th>Costo de referencia</th><th>Por qué rinde menos con este target</th></tr></thead>
+        <tbody>
+          <tr><td>TV abierta</td><td>PNT en Telefe: $0,65 M a $12,3 M</td><td>La ve el 98% de los mayores de 65 y el 84% de los de 18 a 29</td></tr>
+          <tr><td>TV paga</td><td>PNT en TyC: $683.000</td><td>47% de los hogares; 1,41 puntos</td></tr>
+          <tr><td>Radio</td><td>PNT: $5,5 M en La 100 · $1,3 M en Los40</td><td>La escucha el 80% de los de 50 a 64</td></tr>
+          <tr><td>Gráfica</td><td>Página en Clarín: $140,4 M</td><td>34.000 ejemplares</td></tr>
+          <tr><td>Vía pública fija</td><td>MediaBusTV: $18 M por mes</td><td>Se reemplaza por cine y Kiosco, con contacto directo</td></tr>
+        </tbody>
+      </table></div>
+    </details>
+    <details>
+      <summary>Alcance, frecuencia e iGRP por soporte</summary>
+      <div class="tabla"><table class="dat">
+        <thead><tr><th>Soporte</th><th>Impresiones</th><th>En target</th><th>Frec.</th><th>Cobertura</th><th>iGRP</th></tr></thead>
+        <tbody>
+          <tr><td>Instagram</td><td>1.918.652</td><td>805.834</td><td>3</td><td>18,6%</td><td>55,7</td></tr>
+          <tr><td>TikTok</td><td>900.000</td><td>378.000</td><td>3</td><td>8,7%</td><td>26,1</td></tr>
+          <tr><td>YouTube</td><td>248.000</td><td>104.160</td><td>3</td><td>2,4%</td><td>7,2</td></tr>
+          <tr><td>Luzu</td><td>242.409</td><td>101.812</td><td>1</td><td>7,0%</td><td>7,0</td></tr>
+          <tr><td>Vorterix</td><td>53.331</td><td>22.399</td><td>1</td><td>1,5%</td><td>1,5</td></tr>
+          <tr><td>Agustín Creevy</td><td>932.000</td><td>391.440</td><td>3</td><td>9,0%</td><td>27,0</td></tr>
+          <tr><td>El Trinche</td><td>1.166.000</td><td>489.720</td><td>2</td><td>16,9%</td><td>33,8</td></tr>
+          <tr><td>Sofi Martínez</td><td>64.350</td><td>27.027</td><td>3</td><td>0,6%</td><td>1,9</td></tr>
+          <tr><td>Cine</td><td>694.488</td><td>291.685</td><td>1</td><td>20,2%</td><td>20,2</td></tr>
+          <tr><td>Kiosco</td><td>63.000</td><td>26.460</td><td>1</td><td>1,8%</td><td>1,8</td></tr>
+          <tr><td>Patrocinados</td><td>600.000</td><td>252.000</td><td>3</td><td>5,8%</td><td>17,4</td></tr>
+        </tbody>
+        <tfoot><tr><td>Total</td><td>6,88 M</td><td>2,89 M</td><td>3,2</td><td>63,2%</td><td>199,7</td></tr></tfoot>
+      </table></div>
+    </details>
+    <details>
+      <summary>Kiosco: ¿4,3% o 1,8%?</summary>
+      <p>Las dos cifras son correctas y miden cosas distintas. Los 63.000 contactos brutos equivalen al 4,3% del universo. La planilla les aplica el 42% de impresiones que caen dentro del target: quedan 26.460 personas, el 1,8%, que es lo que suma a la cobertura.</p>
+    </details>
+    <details>
+      <summary>Investigación, universo y datos de apoyo</summary>
+      <p>Encuesta propia a 403 personas, del 25 de agosto al 6 de septiembre de 2026. El 59,7% toma mate más veces solo que acompañado; el 58,4% lo toma frente a una pantalla; el 81,6% cree que compartirlo genera cercanía. Al leer “Romance”, el 66,7% lo asocia con amor o pareja, el 38,0% con cercanía, el 22,8% con familia y el 21,1% con compartir. Entre los de 16 a 24, el 81% no conoce la marca. Instagram es la red preferida del 45,9%. Audiencia secundaria: 33 a 40 años; de contacto: 16 a 20; no se cuantifican porque el plan no las compra. Recupero: 228.000 kilos más por año a $850; desde el mes 20, unos $16 M por mes. Presupuesto neto: $241.046.832. Razones para creer: el nombre y las dos manos del isotipo, las 12.000 muestras y el precio.</p>
+    </details>
+  <h3>Documentos</h3>
+  <p>Tesis, capítulos 3 a 8: historia de marca (3.1), hallazgos (4.2 a 4.4), diagnóstico y brief (6.1 a 6.3), concepto y piezas (7), medios, presupuesto y medición (8; tablas 17, 19 y 27). Gerula S.A. (s.f.); INYM (2026).</p>
+</div></dialog>
+
+<dialog id="visor" aria-label="Pieza ampliada"><figure><img src="" alt=""><figcaption></figcaption></figure>
+  <button type="button" id="v-ant" aria-label="Pieza anterior">‹</button><button type="button" id="v-sig" aria-label="Pieza siguiente">›</button>
+  <button class="x" type="button" data-cierra>Cerrar · Esc</button></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/sobre3d.js"></script>
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+<script src="js/vivo.js"></script>
+<script src="js/mov.js"></script>
+</body>
+</html>
