@@ -90,6 +90,15 @@
     solucion: e => `<div class="in">${eye(e)}<h2 class="tit grande pal">${pal(e.titulo)}</h2><p class="lead a-up" style="--d:2">${e.lead}</p>
       <ol class="tres">${e.pasos.map((p, i) => `<li class="a-up" style="--d:${i + 3}"><span class="hn">0${i + 1}</span><strong>${p[0]}</strong><p>${p[1]}</p></li>`).join('')}</ol></div>`,
 
+    target2: e => `<div class="in">${eye(e)}<h2 class="tit a-up">${e.titulo}</h2>
+      <div class="t2">
+        <section class="t2-d a-up" style="--d:1"><h3>${e.durasEye}</h3>
+          <p class="t2-e"><b>${e.edadn}</b><span>${e.edadt}</span></p><p class="t2-s">${e.edads}</p>
+          <dl>${e.duras.map(d => `<div><dt>${d[0]}</dt><dd>${d[1]}</dd></div>`).join('')}</dl>
+          <p class="t2-u"><b>${e.universo.n}</b><span>${e.universot}</span></p></section>
+        <section class="t2-b a-up" style="--d:2"><h3>${e.blandasEye}</h3>
+          <ul>${e.blandas.map((b, k) => `<li class="a-up" style="--d:${k + 3}"><span>${b[0]}</span><strong>${b[1]}</strong></li>`).join('')}</ul></section>
+      </div></div>`,
     target: e => { const span = e.edad.max - e.edad.min + 1;
       return `<div class="in${e.clusters || e.blandas ? ' tm' : ''}">${eye(e)}<h2 class="tit a-up">${e.titulo}</h2>
       <div class="tg3">${e.blandas ? `<p class="tm-t a-up">${e.durasEye}</p>` : ''}
