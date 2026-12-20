@@ -169,16 +169,6 @@ window.TESIS = {
     { tipo: 'pieza', cap: 'Las piezas', n: 17, nombre: 'Adaptaciones Instagram: historias', medio: 'Historias', img: 'img/historias.png', alt: 'Cuatro historias de Instagram en formato vertical' },
 
     /* ---------------- MEDIOS ---------------- */
-    { tipo: 'escalera', cap: 'Reparto de medios', quien: 'Guni', fondo: 'papel',
-      eye: 'Reparto de medios', titulo: 'Cada medio tiene <em>un propósito.</em>',
-      pasos: [
-        { n: '01', nombre: 'Conocer', meta: '63,2%', metad: 'del target va a ver la campaña', obj: 'Alcance y frecuencia', sop: 'Redes, streaming, cine y Kiosco Romance', kpi: '' },
-        { n: '02', nombre: 'Significar', meta: '40%', metad: 'va a asociar Romance con compartir', obj: 'Romance = compartir', sop: 'Streaming, creadores y cine', kpi: '' },
-        { n: '03', nombre: 'Probar', meta: '12.000', metad: 'personas van a probar la yerba', obj: 'El producto en mano', sop: 'Buzón en el súper y sampling de Rappi', kpi: '' },
-        { n: '04', nombre: 'Comprar', meta: '+4%', metad: 'de consumo de Romance en un año', obj: 'Aparecer cuando buscan', sop: 'Retail media y stoppers', kpi: '' }],
-      fuente: 'Tabla 19 de la tesis. Meta de medios: 60% del target × frecuencia 3 = 180 iGRP; el plan estima 63,2% y 199,7 iGRP.',
-      notas: 'La docente de medios no comparte descartar TV y radio: defender con costo por contacto en el target (cuadro en Fuentes, tecla F).' },
-
     { tipo: 'calendario', cap: 'Flowchart', quien: 'Andy', fondo: 'tinta',
       eye: 'Flowchart · 5 de abril al 27 de junio de 2027', titulo: 'Doce semanas, <em>tres momentos.</em>',
       pctQue: 'de la inversión', ayuda: 'Cada barra marca las semanas en que ese medio está al aire.',
