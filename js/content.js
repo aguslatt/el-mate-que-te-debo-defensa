@@ -59,7 +59,7 @@ window.TESIS = {
       notas: 'Es una meta, no un resultado. Las bases salen de la encuesta propia. Las equivalencias son cuentas propias para dar magnitud: 228 t ÷ 28 t por camión ≈ 8; 228.000 kg ÷ 365 ≈ 625 kg por día; 228.000 kg ÷ 50 g ≈ 4,5 millones de mates.' },
 
     { tipo: 'solucion', cap: 'La solución', quien: 'Guni', fondo: 'papel',
-      eye: 'Cómo se resuelve', titulo: 'Que la conozcan <em>por lo que ya significa.</em>',
+      eye: 'Cómo se resuelve', titulo: 'Que la conozcan <em>como la yerba para compartir.</em>',
       lead: 'Romance ya se asocia con el vínculo. Falta que el target la vea, la pruebe y la encuentre.',
       pasos: [
         ['Que la vean', 'Una campaña de posicionamiento que une el nombre Romance con el mate como excusa para encontrarse.', 'img/sillon-padre-hijo.jpg'],
