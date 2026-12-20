@@ -60,7 +60,7 @@ window.TESIS = {
 
     { tipo: 'solucion', cap: 'La solución', quien: 'Guni', fondo: 'papel',
       eye: '', titulo: 'Para que la compren, <em>primero la tienen que conocer.</em>',
-      lead: 'Por eso el problema de ventas se resuelve con comunicación.',
+      lead: 'Por eso el objetivo de ventas se alcanza con comunicación.',
       pasos: [
         ['La conocen', 'Hoy 7 de cada 10 no saben que existe.', 'img/sillon-padre-hijo.jpg'],
         ['La prueban', 'Hoy solo el 3% la toma.', 'img/c-pack.jpg'],
