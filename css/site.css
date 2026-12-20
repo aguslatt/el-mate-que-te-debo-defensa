@@ -1323,4 +1323,5 @@ body[data-tipo=pieza] .pie-nav{bottom:calc(var(--u)*5.4)}
 .t-metodo .me2 .me-n{display:block;font-size:calc(var(--u)*13);line-height:.8;margin:0;white-space:nowrap}
 .me2 strong{font:900 calc(var(--u)*3.4)/1.05 var(--t);text-transform:uppercase;letter-spacing:-.01em;max-width:13em;text-wrap:balance}
 @media (max-width:899px){.t-metodo .in{gap:20px!important}.t-metodo .me-h .lead{font-size:15px}.me2{flex-direction:column;align-items:flex-start;gap:12px;padding-top:16px}.t-metodo .me2 .me-n{font-size:30vw}.me2 strong{font-size:22px}}
+@media (min-width:900px){.aut{gap:0}.aut span+span::before{content:"·";margin:0 .9em;font-weight:800}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
