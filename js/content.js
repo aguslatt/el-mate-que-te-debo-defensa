@@ -85,11 +85,11 @@ window.TESIS = {
       zona: 'CABA y GBA', momento: 'Estudian o trabajan',
       universo: { n: '1.447.510' },
       durasEye: 'Variables duras', blandasEye: 'Variables blandas',
-      blandas: [
-        ['Viven', 'Solos, con amigos o en pareja'],
-        ['El mate', 'Solos, frente a una pantalla'],
-        ['La yerba', 'Por sabor, no por marca'],
-        ['Si les ofrecen un mate', 'Siempre aceptan']],
+      blandas: {
+        mate: ['El mate', 'Lo toman solos', 'frente a una pantalla'],
+        viven: ['Viven', ['Solos', 'Con amigos', 'En pareja']],
+        yerba: ['Eligen la yerba por', [['Sabor', 1], ['Marca', 0]]],
+        ofrecen: ['Si les ofrecen un mate', 'Siempre aceptan'] },
 
       rasgo: 'Deciden y pagan su propia yerba.',
       notas: 'Variables blandas: brief, apartado 6.3.5. Los dos clústeres ("Ceba solo en la facultad", 21 a 27, rol: lograr la prueba; "Recién independizado", 28 a 32, rol: ser la yerba habitual del hogar) se dicen solo si preguntan. Fuente: brief, apartados 6.3.5 y 6.3.6. Las audiencias secundaria y de contacto no se cuantifican. ABC1 queda afuera porque elige premium; D2/E, porque elige por precio mínimo (ya lo cubren El Chasqui y Don Carlos). Viven solos, con amigos o en pareja.' },
