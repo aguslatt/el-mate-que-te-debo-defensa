@@ -171,8 +171,7 @@ ${e.momento ? `<div class="tb a-up" style="--d:5"><p class="tkl">Momento</p><str
 
     metodo: e => `<div class="in">${eye(e)}<div class="me-h"><h2 class="tit grande pal">${pal(e.titulo)}</h2><p class="lead a-up" style="--d:2">${e.lead}</p></div>
       <ol class="me-p">${e.pasos.map((p, k) => `<li class="a-up" style="--d:${3 + k}"><strong>${k + 1} · ${p[0]}</strong><b>${p[2]}</b><p>${p[1]}</p></li>`).join('')}</ol>
-      <div class="me-v a-up" style="--d:7"><div class="me-t"><b class="me-n">${e.pct}</b><strong>${e.pctt}</strong><p>${e.pctd}</p></div>
-        <div class="me-c"><p class="me-k">${e.cada}</p><div class="me-d" aria-hidden="true">${Array.from({ length: 9 }, (_, k) => `<i class="${k < e.dias ? 's' : ''}" style="--k:${k}"><small>${e.diat}</small><b>${k + 1}</b></i>`).join('')}<span>… ${e.de}</span></div></div></div></div>`,
+      <div class="me2 a-up" style="--d:7"><b class="me-n">${e.pct}</b><strong>${e.pctt}</strong></div></div>`,
     inversion: e => { const o = e.filas.map((f, k) => ({ f, k })).sort((x, y) => y.f[2] - x.f[2]);
       const caja = (x, n) => `<div role="button" tabindex="0" class="mo-c c${n % 3}${x.f[2] < 4 ? ' mini' : x.f[2] < 10 ? ' chi' : ''}" data-k="${x.k}" style="flex:${x.f[2]};--d:${n}"><b>${fmt(x.f[2], 1)}%</b><strong>${x.f[0]}</strong><span>${x.f[3]}</span><em>${x.f[1]}</em></div>`;
       const izq = o.slice(0, 2), der = o.slice(2), filas = []; for (let n = 0; n < der.length; n += 2) filas.push(der.slice(n, n + 2));

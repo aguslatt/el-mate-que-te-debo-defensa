@@ -199,7 +199,7 @@ window.TESIS = {
 
     { tipo: 'metodo', cap: 'Cómo se calculó', quien: 'Guni', fondo: 'rojo',
       eye: 'Cómo se calculó el presupuesto', titulo: 'Objetivo <em>y tarea.</em>',
-      lead: 'El método de Kotler y Keller: primero el objetivo, después las tareas para cumplirlo, y recién ahí cuánto cuestan.',
+      lead: 'El método de Kotler y Keller.',
       pasos: [
         ['Objetivo', '60% del target, 3 veces', '180 iGRP'],
         ['Tareas', 'medios, producción y medición', '8 rubros'],
