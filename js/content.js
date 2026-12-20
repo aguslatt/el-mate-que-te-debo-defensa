@@ -60,11 +60,11 @@ window.TESIS = {
 
     { tipo: 'solucion', cap: 'La solución', quien: 'Guni', fondo: 'papel',
       eye: 'Cómo se resuelve', titulo: 'Que la conozcan <em>como la yerba para compartir.</em>',
-      lead: 'Romance ya se asocia con el vínculo. Falta que el target la vea, la pruebe y la encuentre.',
+      lead: 'El nombre ya habla de vínculo. El problema es que casi nadie la conoce.',
       pasos: [
-        ['Que la vean', 'Una campaña de posicionamiento que une el nombre Romance con el mate como excusa para encontrarse.', 'img/sillon-padre-hijo.jpg'],
-        ['Que la prueben', '12.000 muestras de 100 g.', 'img/c-pack.jpg'],
-        ['Que la encuentren', 'Presencia donde el público ya está: streaming, creadores, góndola y delivery.', 'img/kiosco.jpg']],
+        ['Que la vean', 'Hoy 7 de cada 10 no saben que existe.', 'img/sillon-padre-hijo.jpg'],
+        ['Que la prueben', 'Hoy solo el 3% la toma.', 'img/c-pack.jpg'],
+        ['Que la elijan', 'Que esté presente cuando van a comprar yerba.', 'img/kiosco.jpg']],
       notas: 'Puente entre el problema y el objetivo de comunicación: el 69% no la conoce (que la vean), solo el 3% la consume (que la prueben) y por eso la meta es llegar al 60% del target. Posicionamiento y no reconocimiento: no es “acá estoy”, es “soy esto”. Notoriedad y significado se construyen juntos.' },
 
     { tipo: 'objetivo', cap: 'La solución', quien: 'Guni', fondo: 'verde',
