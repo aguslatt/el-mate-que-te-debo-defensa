@@ -84,16 +84,16 @@ window.TESIS = {
       nse: [['ABC1', 0], ['C2', 1], ['C3', 1], ['D1', 1], ['D2 · E', 0]],
       zona: 'CABA y GBA', momento: 'Estudian o trabajan',
       universo: { n: '1.447.510' },
-      clustersEye: 'Dos clústeres',
-      clusters: [
-        { n: '01', nombre: '"Ceba solo en la facultad"', edad: '21 a 27 años', de: 21, a: 27,
-          rasgos: ['Termina la carrera o arranca su primer trabajo', 'El mate es su compañía: lo toma solo, con un stream de fondo', 'Todavía no tiene "su" yerba'], rol: 'Lograr la prueba' },
-        { n: '02', nombre: '"Recién independizado"', edad: '28 a 32 años', de: 28, a: 32,
-          rasgos: ['Vive solo y tiene trabajo estable', 'Extraña la ronda, pero si nadie la propone, no pasa', 'Las compras de la casa ya las hace él: la yerba también'], rol: 'Ser la yerba habitual del hogar' }],
-      comun: 'En común: toman mate solos frente a una pantalla. Y cuando alguien les ofrece uno, siempre dicen que sí.',
+      durasEye: 'Variables duras', blandasEye: 'Variables blandas',
+      blandas: [
+        'El mate es <b>su compañía</b> cuando están solos.',
+        'Toman mate <b>solos, casi todos los días,</b> frente a una pantalla.',
+        'Extrañan la ronda, pero <b>si nadie la propone, no pasa.</b>',
+        'Eligen la yerba <b>por sabor y suavidad,</b> no por marca.',
+        'Cuando les ofrecen un mate, <b>siempre aceptan.</b>'],
 
       rasgo: 'Deciden y pagan su propia yerba.',
-      notas: 'Fuente: brief, apartados 6.3.5 y 6.3.6. Las audiencias secundaria y de contacto no se cuantifican. ABC1 queda afuera porque elige premium; D2/E, porque elige por precio mínimo (ya lo cubren El Chasqui y Don Carlos). Viven solos, con amigos o en pareja.' },
+      notas: 'Variables blandas: brief, apartado 6.3.7. Los dos clústeres ("Ceba solo en la facultad", 21 a 27, rol: lograr la prueba; "Recién independizado", 28 a 32, rol: ser la yerba habitual del hogar) se dicen solo si preguntan. Fuente: brief, apartados 6.3.5 y 6.3.6. Las audiencias secundaria y de contacto no se cuantifican. ABC1 queda afuera porque elige premium; D2/E, porque elige por precio mínimo (ya lo cubren El Chasqui y Don Carlos). Viven solos, con amigos o en pareja.' },
 
     { tipo: 'indicadores', cap: 'El insight', quien: 'Andy', fondo: 'verde',
       eye: 'Lo que encontramos', titulo: 'El mate se toma de manera cada vez más individual. <i>Pero se sigue relacionando con "compartir".</i>',
