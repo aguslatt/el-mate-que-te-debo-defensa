@@ -99,6 +99,15 @@
         <section class="t2-b a-up" style="--d:2"><h3>${e.blandasEye}</h3>
           <ul>${e.blandas.map((b, k) => `<li class="a-up" style="--d:${k + 3}"><span>${b[0]}</span><strong>${b[1]}</strong></li>`).join('')}</ul></section>
       </div></div>`,
+    target3: e => `<div class="in">${eye(e)}<h2 class="tit a-up">${e.titulo}</h2>
+      <div class="t3">
+        <section class="t3-d"><h3 class="a-up" style="--d:1">${e.durasEye}</h3>
+          <p class="t3-n a-pop" style="--d:2"><b>${e.edadn}</b><span>${e.edadt}</span></p>
+          <div class="t3-g">${e.duras.map((d, k) => `<p class="t3-e e${k}" style="--k:${k}"><small>${d[0]}</small>${d[1]}</p>`).join('')}</div>
+          <p class="t3-u" style="--k:${e.duras.length}"><b>${e.universo.n}</b> ${e.universot}</p></section>
+        <section class="t3-b"><h3 class="a-up" style="--d:1">${e.blandasEye}</h3>
+          <ul>${e.blandas.map((b, k) => `<li class="n${k}" style="--k:${k}">${b}</li>`).join('')}</ul></section>
+      </div></div>`,
     target: e => { const span = e.edad.max - e.edad.min + 1;
       return `<div class="in${e.clusters || e.blandas ? ' tm' : ''}">${eye(e)}<h2 class="tit a-up">${e.titulo}</h2>
       <div class="tg3">${e.blandas ? `<p class="tm-t a-up">${e.durasEye}</p>` : ''}

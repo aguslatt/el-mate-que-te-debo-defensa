@@ -78,17 +78,17 @@ window.TESIS = {
         { n: '434.253', t: 'mates de a dos', d: 'si cada uno se sienta con alguien' }] },
       notas: 'Marketing es consumo en doce meses; comunicación es conocimiento y significado en doce semanas. Las equivalencias son cuentas propias para dar magnitud: 868.506 ÷ 100.000 (asistencia aproximada por día de Lollapalooza Argentina) ≈ 9; ÷ 15.000 (capacidad aproximada del Movistar Arena) ≈ 58; ÷ 2 = 434.253 mates compartidos.' },
 
-    { tipo: 'target2', cap: 'El target', quien: 'Guni', fondo: 'papel',
+    { tipo: 'target3', cap: 'El target', quien: 'Guni', fondo: 'papel',
       eye: 'A quién le hablamos', titulo: 'Jóvenes que ya <em>eligen su yerba.</em>',
       durasEye: 'Variables duras', blandasEye: 'Variables blandas',
-      edadn: '21–32', edadt: 'años', edads: 'De contacto: 16 a 20 · Secundaria: 33 a 40',
+      edadn: '21–32', edadt: 'años',
       duras: [['NSE', 'C2 · C3 · D1'], ['Zona', 'CABA y GBA'], ['Momento', 'Estudian o trabajan']],
       universo: { n: '1.447.510' }, universot: 'personas',
       blandas: [
-        ['Cómo viven', 'Solos, con amigos o en pareja.'],
-        ['El mate', 'Lo toman solos frente a una pantalla, pero valoran compartirlo.'],
-        ['Las marcas', 'Las descubren por recomendación, prueba y góndola.'],
-        ['Los medios', 'Contenidos digitales y streaming en vivo.']],
+        'Viven <b>solos, con amigos o en pareja.</b>',
+        'Toman mate <b>solos,</b> frente a una pantalla.',
+        'Eligen la yerba <b>por sabor,</b> no por marca.',
+        'Cuando les ofrecen un mate, <b>siempre aceptan.</b>'],
 
       rasgo: 'Deciden y pagan su propia yerba.',
       notas: 'Variables blandas: brief, apartado 6.3.5. Los dos clústeres ("Ceba solo en la facultad", 21 a 27, rol: lograr la prueba; "Recién independizado", 28 a 32, rol: ser la yerba habitual del hogar) se dicen solo si preguntan. Fuente: brief, apartados 6.3.5 y 6.3.6. Las audiencias secundaria y de contacto no se cuantifican. ABC1 queda afuera porque elige premium; D2/E, porque elige por precio mínimo (ya lo cubren El Chasqui y Don Carlos). Viven solos, con amigos o en pareja.' },
