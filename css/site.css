@@ -1313,4 +1313,5 @@ body[data-tipo=pieza] .pie-nav{bottom:calc(var(--u)*5.4)}
 .mov .on :is(.giga,.me-n){animation:none}
 .mov .on .giga.llego,.mov .on .me-n.llego{animation:mvLlego .5s var(--ease)}
 .mov .on :is(.tarj,.clu,.ind,.me-d i.s,.cifras li){animation:none}
+@media (min-width:900px){.t-target .in.tm{padding-top:calc(var(--u)*7)!important;padding-bottom:calc(var(--u)*2.8)!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
