@@ -1386,8 +1386,12 @@ body[data-tipo=pieza] .pie-nav{bottom:calc(var(--u)*5.4)}
 .t3-b .n0{--r:-2deg}.t3-b .n1{--r:1.6deg;margin-left:calc(var(--u)*4)}.t3-b .n2{--r:-1.2deg;margin-left:calc(var(--u)*1)}.t3-b .n3{--r:2deg;margin-left:calc(var(--u)*5)}
 .t3-b .n1::before,.t3-b .n3::before{left:auto;right:1.2em;rotate:4deg;background:rgba(169,21,21,.45)}
 .js .t-target3 :is(.t3-e,.t3-u){opacity:0;scale:.6;rotate:calc(var(--r,0deg) - 14deg)}
-.js .t-target3 .t3-b li{opacity:0;translate:calc(var(--u)*6) 0;rotate:calc(var(--r,0deg) + 9deg)}
+.js :is(.t-target3,.t-target) .t3-b li{opacity:0;translate:calc(var(--u)*6) 0;rotate:calc(var(--r,0deg) + 9deg)}
 .js .t-target3.on :is(.t3-e,.t3-u){opacity:1;scale:1;rotate:var(--r,0deg);transition:opacity .35s,scale .55s cubic-bezier(.3,1.5,.5,1),rotate .55s cubic-bezier(.3,1.5,.5,1);transition-delay:calc(.9s + var(--k)*.16s)}
-.js .t-target3.on .t3-b li{opacity:1;translate:0 0;rotate:var(--r,0deg);transition:opacity .4s,translate .6s cubic-bezier(.2,.9,.3,1.15),rotate .6s cubic-bezier(.2,.9,.3,1.15);transition-delay:calc(1.1s + var(--k)*.22s)}
+.js :is(.t-target3,.t-target).on .t3-b li{opacity:1;translate:0 0;rotate:var(--r,0deg);transition:opacity .4s,translate .6s cubic-bezier(.2,.9,.3,1.15),rotate .6s cubic-bezier(.2,.9,.3,1.15);transition-delay:calc(1.1s + var(--k)*.22s)}
 @media (max-width:899px){.t-target3 .tit{font-size:8.4vw}.t3{grid-template-columns:1fr;gap:28px}.t3 h3{font-size:14px}.t3-n b{font-size:34vw}.t3-n span{font-size:20px}.t3-e{font-size:15px}.t3-e small{font-size:9px}.t3-u{font-size:15px;margin-left:0}.t3-u b{font-size:11vw}.t3-b li{font-size:16px;margin-left:0!important}}
+.t-target .tm-c .t3-b{flex:1;display:flex;align-items:center;padding-top:calc(var(--u)*2.2)}
+.t-target .tm-c .t3-b ul{width:100%;gap:calc(var(--u)*1.5)}
+.t-target .tm-c .t3-b li{font-size:calc(var(--u)*1.55)}
+@media (max-width:899px){.t-target .tm-c .t3-b{padding-top:18px}.t-target .tm-c .t3-b ul{gap:16px}.t-target .tm-c .t3-b li{font-size:16px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

@@ -78,12 +78,13 @@ window.TESIS = {
         { n: '434.253', t: 'mates de a dos', d: 'si cada uno se sienta con alguien' }] },
       notas: 'Marketing es consumo en doce meses; comunicación es conocimiento y significado en doce semanas. Las equivalencias son cuentas propias para dar magnitud: 868.506 ÷ 100.000 (asistencia aproximada por día de Lollapalooza Argentina) ≈ 9; ÷ 15.000 (capacidad aproximada del Movistar Arena) ≈ 58; ÷ 2 = 434.253 mates compartidos.' },
 
-    { tipo: 'target3', cap: 'El target', quien: 'Guni', fondo: 'papel',
+    { tipo: 'target', cap: 'El target', quien: 'Guni', fondo: 'set',
       eye: 'A quién le hablamos', titulo: 'Jóvenes que ya <em>eligen su yerba.</em>',
+      edad: { min: 16, max: 40, tramos: [[16, 20, 'De contacto'], [21, 32, 'Target'], [33, 40, 'Secundaria']] },
+      nse: [['ABC1', 0], ['C2', 1], ['C3', 1], ['D1', 1], ['D2 · E', 0]],
+      zona: 'CABA y GBA', momento: 'Estudian o trabajan',
+      universo: { n: '1.447.510' },
       durasEye: 'Variables duras', blandasEye: 'Variables blandas',
-      edadn: '21–32', edadt: 'años',
-      duras: [['NSE', 'C2 · C3 · D1'], ['Zona', 'CABA y GBA'], ['Momento', 'Estudian o trabajan']],
-      universo: { n: '1.447.510' }, universot: 'personas',
       blandas: [
         'Viven <b>solos, con amigos o en pareja.</b>',
         'Toman mate <b>solos,</b> frente a una pantalla.',
