@@ -1407,7 +1407,7 @@ body[data-tipo=pieza] .pie-nav{bottom:calc(var(--u)*5.4)}
 .tm-w .regla2 em{margin-top:.5em;font-size:calc(var(--u)*.9)}
 .tm-w .nsev span{font:800 calc(var(--u)*1.25)/1 var(--t);padding:.85em 0}
 .tm-w .nsev .on{flex:1}
-.tm-w .nsev .no{text-decoration:line-through;text-decoration-thickness:2px}
+.tm-w .nsev .no{text-decoration:none}
 .tm-2{display:grid;grid-template-columns:1.15fr 1fr;gap:calc(var(--u)*2.2);align-items:start;border-top:1px solid rgba(58,32,24,.18);padding-top:calc(var(--u)*1.9)}
 .tm-2 strong{display:block;font:800 calc(var(--u)*1.75)/1.15 var(--t);color:var(--rojo)}
 @media (max-width:899px){.tm-w{gap:18px;padding-top:6px}.tm-w .tkl{font-size:10px}.tm-w .regla2 .on b{font-size:26px}.tm-w .regla2 em{font-size:10px}.tm-w .nsev span{font-size:13px}.tm-2{grid-template-columns:1fr;gap:18px;padding-top:16px}.tm-2 strong{font-size:18px}}
