@@ -85,7 +85,7 @@ window.TESIS = {
       blandas: {
         mate: ['El mate', 'Lo toman solos', 'frente a una pantalla'],
         viven: ['Viven', ['Solos', 'Con amigos', 'En pareja']],
-        yerba: ['Frente a las marcas', 'No son fieles a ninguna'],
+        yerba: ['Frente a otra yerba', 'Están abiertos a probarla'],
         ofrecen: ['Si les ofrecen un mate', 'Siempre aceptan'] },
 
       rasgo: 'Deciden y pagan su propia yerba.',
