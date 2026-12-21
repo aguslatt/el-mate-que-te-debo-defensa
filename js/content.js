@@ -30,7 +30,7 @@ window.TESIS = {
       desde: 1978, hasta: 2026,
       hitos: [
         { n: '1978', t: 'Nace Romance', d: '“del amor de un hombre por una mujer”: la categoría se nombra por lugares o apellidos; Romance, por un vínculo.' },
-        { n: '126', t: 'años después', d: 'Gerula S.A. sigue siendo familiar y vendió 5,7 millones de kilos en 2025.' }],
+        { n: '48', t: 'años después', d: 'Gerula S.A. sigue siendo familiar y vendió 5,7 millones de kilos en 2025.' }],
       dib: [['corazon', 90, 16, 10, 12], ['paquete', 93, 80, 10, -6]],
       fuente: 'Gerula S.A. (s.f.); INYM (2026).',
       notas: 'Tres datos y seguir: quién, para quién y hace cuánto. El nombre es el activo: el vínculo ya está en el paquete.' },
