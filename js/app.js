@@ -88,7 +88,7 @@
       ${e.equiv ? `<div class="equiv"><p class="k a-up" style="--d:5">${e.equiv.titulo}</p><ul>${e.equiv.items.map((x, i) => `<li class="a-up" style="--d:${i + 6}"><b>${x.n}</b><strong>${x.t}</strong><span>${x.d}</span>${x.camiones ? `<i class="cam" aria-hidden="true">${Array.from({ length: x.camiones }, (y, k) => `<svg viewBox="0 0 34 16" style="--k:${k}"><path d="M0 1h21v11H0zM22 5h7l5 4v3H22zM4 12a2.6 2.6 0 1 0 5.200 0zM24 12a2.6 2.6 0 1 0 5.200 0z"/></svg>`).join('')}</i>` : ''}${x.estadios ? `<i class="est" aria-hidden="true">${Array.from({ length: x.estadios }, (y, k) => `<svg viewBox="0 0 40 28" style="--k:${k}"><path fill-rule="evenodd" d="M20 0C31 0 40 6 40 14S31 28 20 28 0 22 0 14 9 0 20 0zm0 8c-6 0-10 2.700-10 6s4 6 10 6 10-2.700 10-6-4-6-10-6z"/><ellipse cx="20" cy="14" rx="7" ry="3.800" class="c"/></svg>`).join('')}</i>` : ''}</li>`).join('')}</ul></div>` : ''}</div>${e.pack ? `<img class="fpack" src="img/pack-${e.pack}.png" alt="">` : ''}`,
 
     solucion: e => `<div class="in">${eye(e)}<h2 class="tit grande pal">${pal(e.titulo)}</h2><p class="lead a-up" style="--d:2">${e.lead}</p>
-      <ol class="tres">${e.pasos.map((p, i) => `<li class="a-up" style="--d:${i + 3}"><span class="hn">0${i + 1}</span><strong>${p[0]}</strong><p>${p[1]}</p></li>`).join('')}</ol></div>`,
+      ${e.pasos.length ? `<ol class="tres">${e.pasos.map((p, i) => `<li class="a-up" style="--d:${i + 3}"><span class="hn">0${i + 1}</span><strong>${p[0]}</strong><p>${p[1]}</p></li>`).join('')}</ol>` : ''}</div>`,
 
     target2: e => `<div class="in">${eye(e)}<h2 class="tit a-up">${e.titulo}</h2>
       <div class="t2">

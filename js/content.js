@@ -59,12 +59,9 @@ window.TESIS = {
       notas: 'Es una meta, no un resultado. Las bases salen de la encuesta propia. Las equivalencias son cuentas propias para dar magnitud: 228 t ÷ 28 t por camión ≈ 8; 228.000 kg ÷ 365 ≈ 625 kg por día; 228.000 kg ÷ 50 g ≈ 4,5 millones de mates.' },
 
     { tipo: 'solucion', cap: 'La solución', quien: 'Guni', fondo: 'papel',
-      eye: '', titulo: 'Para que la compren, <em>primero la tienen que conocer.</em>',
-      lead: 'Por eso el objetivo de ventas se alcanza con comunicación.',
-      pasos: [
-        ['La conocen', 'Hoy 7 de cada 10 no saben que existe.', 'img/sillon-padre-hijo.jpg'],
-        ['La prueban', 'Hoy solo el 3% la toma.', 'img/c-pack.jpg'],
-        ['La eligen', 'Así llega el +4% de consumo.', 'img/kiosco.jpg']],
+      eye: '', titulo: '¿Cómo se llega a ese 4%? <em>Haciendo que la conozcan.</em>',
+      lead: 'Hoy <b>7 de cada 10</b> no saben que Romance existe.<br>Si no la conocen, no la pueden elegir.',
+      pasos: [],
       notas: 'Puente entre el problema y el objetivo de comunicación: el 69% no la conoce (que la vean), solo el 3% la consume (que la prueben) y por eso la meta es llegar al 60% del target. Posicionamiento y no reconocimiento: no es “acá estoy”, es “soy esto”. Notoriedad y significado se construyen juntos.' },
 
     { tipo: 'objetivo', cap: 'La solución', quien: 'Guni', fondo: 'verde',
