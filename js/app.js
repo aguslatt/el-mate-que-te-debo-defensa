@@ -80,7 +80,7 @@
 
     obj2: e => `<div class="in"><div class="o2-t">${eye(e)}<h2 class="o2-m a-up">${e.lead}</h2></div>
       <div class="o2-v"><p class="o2-n a-pop" style="--d:2">${e.pre || ''}${e.num}${e.suf || ''}<small>${e.titulo}</small></p>${e.pack ? `<img class="o2-p" src="img/pack-${e.pack}.png" alt="">` : ''}</div>
-      <div class="o2-d a-up" style="--d:3"><div class="o2-a"><b>${e.datos[1][0]}</b><strong>${e.datos[1][1]}</strong><p><em>${e.datos[0][0]}</em> ${e.datos[0][1]}</p></div>
+      <div class="o2-d a-up" style="--d:3"><div class="o2-a"><b>${e.datos[1][0]}</b><strong>${e.datos[1][1]}</strong></div>
       <div class="o2-b"><p class="o2-k">${e.equiv.titulo}</p><ul>${e.equiv.items.map((x, i) => `<li class="a-up" style="--d:${i + 4}"><b>${x.n}</b><strong>${x.t}</strong><span>${x.d}</span>${x.camiones ? `<i class="cam" aria-hidden="true">${Array.from({ length: x.camiones }, (y, k) => `<svg viewBox="0 0 34 16" style="--k:${k}"><path d="M0 1h21v11H0zM22 5h7l5 4v3H22zM4 12a2.6 2.6 0 1 0 5.200 0zM24 12a2.6 2.6 0 1 0 5.200 0z"/></svg>`).join('')}</i>` : ''}</li>`).join('')}</ul></div></div></div>`,
     objetivo: e => `<div class="in">${eye(e)}<h2 class="ob-m a-up">${e.lead}</h2>
       <div class="ob-f"><div class="obj"><p class="giga a-pop" style="--d:2">${cnt(e.num, e.dec, e.pre, e.suf)}</p><p class="tit a-up" style="--d:2">${e.titulo}</p></div>
